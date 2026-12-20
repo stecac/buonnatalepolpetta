@@ -1,0 +1,55 @@
+media:
+  input: assets
+  output: /assets
+
+content:
+  - name: lettera
+    label: Lettera
+    type: file
+    path: lettera.json
+    fields:
+      - name: dedica
+        label: Dedica sulla busta
+        type: string
+      - name: saluto
+        label: Saluto iniziale
+        type: string
+      - name: introduzione
+        label: Prima parte della lettera
+        type: text
+        description: Una riga vuota separa un paragrafo dall'altro.
+      - name: fiori
+        label: I fiori
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: nome
+            label: Nome
+            type: string
+          - name: significato
+            label: Significato
+            type: string
+          - name: nota
+            label: Riga sotto il significato (facoltativa)
+            type: string
+          - name: immagine
+            label: Acquerello
+            type: image
+          - name: dedica_fiore
+            label: Dedica personale
+            type: text
+            description: Da 30 a 70 parole circa. Una riga vuota crea un nuovo paragrafo. Se resta vuota, la pagina mostra solo nome e significato. Togli la scritta [DA SOSTITUIRE] quando scrivi il testo definitivo.
+      - name: conclusione
+        label: Seconda parte della lettera
+        type: text
+        description: Una riga vuota separa un paragrafo dall'altro.
+      - name: finale
+        label: Frase finale
+        type: string
+      - name: firma
+        label: Firma
+        type: text
+      - name: natale
+        label: Illustrazione finale
+        type: image

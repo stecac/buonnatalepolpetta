@@ -1,0 +1,53 @@
+{
+  "dedica": "Per Polpetta",
+  "saluto": "Cara Polpetta,",
+  "introduzione": "uno dei miei crucci più grandi in questi mesi di novembre e dicembre è stato quello di non riuscire a pensare a un bel regalo di Natale. Vuoi perché sono pessimo con i regali, vuoi perché qui in America di cose eleganti e raffinate ne ho viste ben poche, vuoi perché contavo di trovare qualcosa in Italia…\n\nAlla fine ho pensato ai fiori, che sono sempre una bella cosa, almeno finché durano. E siccome a noi piace conservare anche le più piccole cose, ho pensato di cercarne alcuni che non appassissero.\n\nHo trovato questo negozietto a Zurigo, mi sono messo accanto una guida sul significato dei fiori e, un fiore alla volta, ho composto questo bouquet per te.",
+  "fiori": [
+    {
+      "nome": "Ibisco",
+      "significato": "Bellezza delicata",
+      "nota": "Il tuo amato fiore.",
+      "immagine": "/assets/ibisco.jpg",
+      "dedica_fiore": "[DA SOSTITUIRE] Il fatto che sia il suo fiore preferito e un ricordo legato a questa sua passione."
+    },
+    {
+      "nome": "Giglio bianco",
+      "significato": "Purezza e rinascita",
+      "nota": "",
+      "immagine": "/assets/giglio-bianco.jpg",
+      "dedica_fiore": "[DA SOSTITUIRE] Il prossimo capitolo della vostra vita insieme, dopo questi mesi di lontananza."
+    },
+    {
+      "nome": "Margherita",
+      "significato": "Innocenza e fedeltà",
+      "nota": "",
+      "immagine": "/assets/margherita.jpg",
+      "dedica_fiore": "[DA SOSTITUIRE] Un piccolo episodio di quotidianità, apparentemente insignificante, ma che custodisci con affetto."
+    },
+    {
+      "nome": "Iris",
+      "significato": "Saggezza e rispetto",
+      "nota": "",
+      "immagine": "/assets/iris.jpg",
+      "dedica_fiore": "[DA SOSTITUIRE] Un momento in cui hai particolarmente apprezzato il suo carattere o il suo modo di pensare."
+    },
+    {
+      "nome": "Lavanda",
+      "significato": "Devozione",
+      "nota": "",
+      "immagine": "/assets/lavanda.jpg",
+      "dedica_fiore": "[DA SOSTITUIRE] Un episodio che racconti come vi siete presi cura l'uno dell'altra nonostante la distanza."
+    },
+    {
+      "nome": "Orchidea",
+      "significato": "Amore, bellezza e raffinatezza",
+      "nota": "",
+      "immagine": "/assets/orchidea.jpg",
+      "dedica_fiore": "[DA SOSTITUIRE] Un ricordo romantico, magari dei primi tempi della vostra relazione."
+    }
+  ],
+  "conclusione": "Mi piaceva l'idea che ogni fiore avesse qualcosa da raccontarti, ma soprattutto mi piaceva l'idea di regalarti qualcosa che potessimo un giorno portare nella nostra casetta, ovunque questa sarà.\n\nQuesti mesi non sono stati semplici, ma non vedo l'ora che possiamo finalmente goderci un po' di quotidianità insieme, senza dover organizzare anche la visione di un film in funzione del fuso orario.\n\nNon vedo l'ora di tutte quelle piccole cose che, quando si vive lontani, tanto piccole non sono.\n\nQuanto sono stato fortunato a incontrarti, polpettina mia.\n\nBuon Natale, amore mio.",
+  "finale": "Per questo e per tutti i Natali che verranno.",
+  "firma": "Ti amo tanto tanto tanto.\nIl tuo polpetto ❤️",
+  "natale": "/assets/natale.jpg"
+}
