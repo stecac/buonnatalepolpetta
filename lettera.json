@@ -1,47 +1,41 @@
 {
   "dedica": "Per Polpetta",
   "saluto": "Cara Polpetta,",
-  "introduzione": "uno dei miei crucci più grandi in questi mesi di novembre e dicembre è stato quello di non riuscire a pensare a un bel regalo di Natale. Vuoi perché sono pessimo con i regali, vuoi perché qui in America di cose eleganti e raffinate ne ho viste ben poche, vuoi perché contavo di trovare qualcosa in Italia…\n\nAlla fine ho pensato ai fiori, che sono sempre una bella cosa, almeno finché durano. E siccome a noi piace conservare anche le più piccole cose, ho pensato di cercarne alcuni che non appassissero.\n\nHo trovato questo negozietto a Zurigo, mi sono messo accanto una guida sul significato dei fiori e, un fiore alla volta, ho composto questo bouquet per te.",
+  "introduzione": "in questi mesi ho pensato parecchio a cosa regalarti per Natale. Vuoi perché sono pessimo con i regali, vuoi perché qui in America di cose eleganti e raffinate ne ho viste poche, vuoi perché contavo di trovare qualcosa in Italia…\n\nAlla fine ho pensato ai fiori, che sono sempre una bella cosa, almeno finché durano. E siccome a noi piace conservare anche le cose più piccole, mi sono messo a cercarne alcuni che non appassissero.\n\nHo trovato un negozio a Zurigo in cui si poteva comporre il proprio bouquet scegliendo i fiori uno per uno. Mi sono fatto una cultura sul loro significato e ho cercato di scegliere quelli a cui riuscivo ad associare qualcosa di te e di noi.",
   "fiori": [
     {
       "nome": "Ibisco",
       "significato": "Bellezza delicata",
-      "nota": "Il tuo amato fiore.",
       "immagine": "/assets/ibisco.jpg",
-      "dedica_fiore": "[DA SOSTITUIRE] Il fatto che sia il suo fiore preferito e un ricordo legato a questa sua passione."
+      "dedica_fiore": "Mi fa pensare alla prima volta che ti ho vista in quell'aula e a tutte le volte in cui, ancora oggi, mi ritrovo a guardarti."
     },
     {
       "nome": "Giglio bianco",
       "significato": "Purezza e rinascita",
-      "nota": "",
       "immagine": "/assets/giglio-bianco.jpg",
       "dedica_fiore": "[DA SOSTITUIRE] Il prossimo capitolo della vostra vita insieme, dopo questi mesi di lontananza."
     },
     {
       "nome": "Margherita",
       "significato": "Innocenza e fedeltà",
-      "nota": "",
       "immagine": "/assets/margherita.jpg",
       "dedica_fiore": "[DA SOSTITUIRE] Un piccolo episodio di quotidianità, apparentemente insignificante, ma che custodisci con affetto."
     },
     {
       "nome": "Iris",
       "significato": "Saggezza e rispetto",
-      "nota": "",
       "immagine": "/assets/iris.jpg",
       "dedica_fiore": "[DA SOSTITUIRE] Un momento in cui hai particolarmente apprezzato il suo carattere o il suo modo di pensare."
     },
     {
       "nome": "Lavanda",
       "significato": "Devozione",
-      "nota": "",
       "immagine": "/assets/lavanda.jpg",
       "dedica_fiore": "[DA SOSTITUIRE] Un episodio che racconti come vi siete presi cura l'uno dell'altra nonostante la distanza."
     },
     {
       "nome": "Orchidea",
       "significato": "Amore, bellezza e raffinatezza",
-      "nota": "",
       "immagine": "/assets/orchidea.jpg",
       "dedica_fiore": "[DA SOSTITUIRE] Un ricordo romantico, magari dei primi tempi della vostra relazione."
     }
