@@ -10,22 +10,22 @@
       "dedica_fiore": "Mi fa pensare alla prima volta che ti ho vista in quell'aula e a tutte le volte in cui, ancora oggi, mi ritrovo a guardarti."
     },
     {
-      "nome": "Giglio bianco",
-      "significato": "Purezza e rinascita",
-      "immagine": "/assets/giglio-bianco.jpg",
-      "dedica_fiore": "Mi fa pensare a quando, per la prima volta, non avremo già una data in cui salutarci e a tutto l'amore con cui costruiremo la nostra quotidianità."
-    },
-    {
       "nome": "Margherita",
       "significato": "Innocenza e fedeltà",
       "immagine": "/assets/margherita.jpg",
       "dedica_fiore": "Mi fa pensare a Gator e Angurietta e alle sere al telefono, ognuno abbracciato al proprio peluche."
     },
     {
+      "nome": "Orchidea",
+      "significato": "Amore, bellezza e raffinatezza",
+      "immagine": "/assets/orchidea.jpg",
+      "dedica_fiore": "Mi fa pensare a quel \"tanto bene\" che cresceva un \"tanto\" alla volta, fino al \"ti amo\" con cui siamo esplosi il giorno in cui ci siamo rivisti."
+    },
+    {
       "nome": "Iris",
       "significato": "Saggezza e rispetto",
       "immagine": "/assets/iris.jpg",
-      "dedica_fiore": "Mi fa pensare a come abbiamo affrontato le difficoltà di quest'estate, al coraggio e all'equilibrio che tanto ammiro in te e alla determinazione con cui porti avanti ciò in cui credi. E a quanto siamo bravi, per fortuna, a sfollare a turno."
+      "dedica_fiore": "Mi fa pensare a come abbiamo affrontato le difficoltà di quest'estate, al coraggio e all'equilibrio che ammiro in te e alla determinazione con cui porti avanti ciò in cui credi. E a quanto siamo bravi, per fortuna, a sfollare a turno."
     },
     {
       "nome": "Lavanda",
@@ -34,13 +34,13 @@
       "dedica_fiore": "Mi fa pensare a tutti quei gesti, piccoli e grandi, con cui, ognuno a modo suo, ci prendiamo cura dell'altro, nei giorni sereni e in quelli difficili."
     },
     {
-      "nome": "Orchidea",
-      "significato": "Amore, bellezza e raffinatezza",
-      "immagine": "/assets/orchidea.jpg",
-      "dedica_fiore": "Mi fa pensare a quel \"tanto bene\" che cresceva un \"tanto\" alla volta, fino al \"ti amo\" con cui siamo esplosi il giorno in cui ci siamo rivisti."
+      "nome": "Giglio bianco",
+      "significato": "Purezza e rinascita",
+      "immagine": "/assets/giglio-bianco.jpg",
+      "dedica_fiore": "Mi fa pensare a quando, per la prima volta, non avremo già una data in cui salutarci e a tutto l'amore con cui costruiremo la nostra quotidianità."
     }
   ],
-  "conclusione": "Sono tanto orgoglioso di quello che abbiamo costruito in poco più di un anno e di come ogni giorno ci battiamo per ciò che è nostro.\n\nMi rende felice immaginare la nostra casetta piena di vita e di amore, e la dolcezza di concludere finalmente ogni giornata insieme, ma ancora di più sapere che siamo una famiglia.\n\nSei il mio tesoro, polpettina mia. Desidero avere cura di te, saperti felice e realizzare insieme a te tutte quelle cose che tanto ci piace sognare.\n\nQuanto sono stato fortunato a incontrarti.\n\nBuon Natale, amore mio...",
+  "conclusione": "Questi fiori raccontano un bel pezzo della nostra storia.\n\nSono molto orgoglioso di quello che abbiamo costruito in poco più di un anno e di come ogni giorno ci battiamo per ciò che è nostro.\n\nMi rende felice immaginare la nostra casetta piena di vita e di amore, e la dolcezza di concludere finalmente ogni giornata insieme, ma ancora di più sapere che siamo una famiglia.\n\nSei il mio tesoro, polpettina mia. Desidero avere cura di te, saperti felice e realizzare insieme a te tutto ciò che ci piace sognare.\n\nQuanto sono stato fortunato a incontrarti.\n\nBuon Natale, amore mio...",
   "finale": "Per questo e per tutti i Natali che verranno.",
   "firma": "Ti amo tanto tanto tanto.\nIl tuo polpetto ❤️",
   "natale": "/assets/natale.jpg"
